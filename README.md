@@ -17,6 +17,12 @@ If that's too much, tell Claude in your `CLAUDE.md` when to skip it (see "Our ho
 | Skill | What it does | Install |
 | --- | --- | --- |
 | **no-ai-slop** ([petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop)) | Edits writing so it sounds less like AI while keeping your voice (cuts "it's not X, it's Y", "here's the thing", fake-deep endings...). `/no-ai-slop <text>` edits; `/no-ai-slop is this slop? <text>` only flags. | `npx skills add petergyang/no-ai-slop --skill no-ai-slop --global --yes` (or copy its `skills/no-ai-slop` folder into `%USERPROFILE%\.claude\skills\`) |
+| **speedrun** (ours, in this repo) | Runs any setup or admin job that needs some of your clicks — accounts, connectors, bots, webhooks, cloud setup — as fast as possible. Claude does every part it can and hands you one short step at a time: the link, the exact clicks, copy-ready text, and how to tell it worked. Keeps progress, so a long setup can be resumed. | Copy this repo's `skills/speedrun` folder into `%USERPROFILE%\.claude\skills\` |
+
+The speedrun skill lives in this repo rather than being installed from elsewhere, so edits belong here.
+It is written for Andrew's PC: the description names him, and the "Known shortcuts and traps" section is
+about tools on that machine (UI Report Tool's clipboard, Claude in Chrome's tab group). Everything else is
+general. Change those lines to match your own setup after copying it in.
 
 Built in, nothing to install: the Claude desktop app already has skills for Word, PowerPoint, Excel and PDF files,
 deep research, scheduling, and browser / computer use.
