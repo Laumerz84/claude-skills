@@ -31,6 +31,12 @@ them in parallel and not asking, not from dropping them.
 Known shortcuts and traps on this PC:
 - Secrets: the UI Report Tool reuses the clipboard, so a copied token can be overwritten before you
   read it. Prefer opening an empty file in Notepad for the user to paste into (Ctrl+V, Ctrl+S).
+- Claude in Chrome not connected: before any step that needs a website, call its tab-context tool.
+  If the extension isn't reachable, make connecting it the next user step (open
+  https://chromewebstore.google.com/detail/fcoeoabgfenejglbffodgkkbkcdhcgfn in Chrome: Add to
+  Chrome, pin, open the side panel, sign in) instead of quietly switching to the built-in browser.
+  Fall back to the built-in browser or hand-written clicks only if it still won't connect after a
+  few rounds (~5 min). (Router fix, 2026-11-07.)
 - Claude in Chrome's tab group can be a separate session from the user's own tabs (not signed in to
   Discord, etc.). Check the sign-in state first; if it's out, hand that one site's clicks to the user
   in their own tab rather than fighting it.
