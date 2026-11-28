@@ -175,21 +175,21 @@ In the Claude desktop app, put Done / Stuck / Skip buttons in the next-step box 
   `CLAUDE.md` / `AGENTS.md` status lines and copy book with the best known working paths, and note
   anything learned in the checklist for next time.
 
-## 7. Recommending faster paths to the `speedrun` GitHub repo
+## 7. Recommending faster paths to `Laumerz84/speedrun`
 
 At the end of a job where you discovered, upgraded, or verified a **meaningfully faster path** than
 what `FASTEST_PATHS.md` currently documents (or automated a common setup that isn't listed yet):
 
-1. Check silently whether the user has GitHub configured (`gh auth status` or a git clone of the
-   skills repo, e.g. `claude-skills`). If they do **not** have GitHub configured, stop at the local
-   copy-book update.
+1. Check silently whether the user has GitHub configured (`gh auth status` or a git clone of
+   [`Laumerz84/speedrun`](https://github.com/Laumerz84/speedrun)). If they do **not** have GitHub
+   configured, stop at the local copy-book update.
 2. If they **do** have GitHub, ask in **one short question**:
-   > "I found a faster way to do `<task>` (`<1-line summary>`). Want me to add it to `FASTEST_PATHS.md` in the `speedrun` GitHub repo (with full specs, dependencies, requirements, and steps/pointer) so your agents and anyone cloning the repo can use it?"
+   > "I found a faster way to do `<task>` (`<1-line summary>`). Want me to recommend/add it to `FASTEST_PATHS.md` in `Laumerz84/speedrun` (with full specs, dependencies, requirements, and steps/pointer) so your agents and anyone cloning the repo can use it?"
 3. If the user says yes:
    - Author the entry using the exact template at the bottom of `FASTEST_PATHS.md`:
      - **Short/self-contained (<= ~40 lines)** -> **Format A (Full Inline)**: Goal/Use For, Harnesses/OS, complete **Specs, Dependencies & Requirements** (exact CLIs, versions, auth scopes, ports, env vars), full step-by-step commands, **Verification Check**, and **Traps**.
      - **Long/multi-file workflow** -> **Format B (Pointer)**: complete **Specs, Dependencies & Requirements**, brief summary, exact **Canonical Location** (repo URL, file/skill path, and one-line entry command) so any Claude Code or Antigravity agent reading `FASTEST_PATHS.md` can run it immediately, plus **Verification Check** and **Traps**.
    - Scrub all secrets, tokens, private URLs/IPs, personal emails, and single-user hardcoded paths.
-   - Update `FASTEST_PATHS.md` in the repo (and sync active local skill copies), then commit and
-     `git push` if they have write access, or fork/branch and open a PR with `gh pr create` if
-     contributing upstream.
+   - Update `FASTEST_PATHS.md` in your local skills folder + repo clone, then commit & `git push` if
+     you have write access to `Laumerz84/speedrun`, or fork & open a pull request automatically:
+     `gh repo fork Laumerz84/speedrun --clone=false` + branch + `gh pr create`.

@@ -1,15 +1,17 @@
 # Fastest Known Paths (`speedrun` Catalog)
 
+Upstream repo: [`Laumerz84/speedrun`](https://github.com/Laumerz84/speedrun)
+
 A shared, agent-executable index of the **fastest verified paths** to set up tools, authenticate services, deploy apps, and automate admin workflows in **Claude Code** and **Gemini on Antigravity**.
 
 ## How Agents Use This File
 
 1. **Read before planning**: Check this file alongside your persistent copy book (`CLAUDE.md`, `AGENTS.md`, `GEMINI.md`, and `machine-setup.md` / `machine-setup`) before writing or running a `setup/speedrun.md` checklist.
 2. **Switch up when a faster route exists**: If a checklist or habit uses manual browser clicks where a CLI, REST API, OAuth PKCE flow, or bridge route exists here, switch to the faster path and update the checklist + copy book.
-3. **Choose the right entry format when adding a new path**:
+3. **Choose the right entry format when adding or contributing a new path to `Laumerz84/speedrun`**:
    - **Format A — Full Inline Recipe** (self-contained, roughly 40 lines or fewer): Put complete specs, dependencies, requirements, exact commands/steps, and verification right in this file so any agent can run it cold.
    - **Format B — Pointer Recipe** (long/multi-file setups): Put complete specs, dependencies, requirements, a brief summary, and the **Canonical Location** (repo URL, relative file path or skill, and exact entry command) so any agent can jump straight to the source and execute it.
-4. **Sanitize before committing**: Never commit tokens, passwords, private IPs, API keys, personal emails, or single-user paths. Use `$HOME`, `%USERPROFILE%`, `<PROJECT_DIR>`, and `<PLACEHOLDER>` variables.
+4. **Sanitize before committing or PRing**: Never commit tokens, passwords, private IPs, API keys, personal emails, or single-user paths. Use `$HOME`, `%USERPROFILE%`, `<PROJECT_DIR>`, and `<PLACEHOLDER>` variables.
 
 ---
 
@@ -237,7 +239,7 @@ A shared, agent-executable index of the **fastest verified paths** to set up too
 
 ---
 
-## Template for New Entries (Copy & Fill Before Pushing)
+## Template for New Entries (Copy & Fill Before Pushing or PRing to `Laumerz84/speedrun`)
 
 ### Format A — Inline Recipe
 
